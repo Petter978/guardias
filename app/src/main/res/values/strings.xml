@@ -1,0 +1,55 @@
+<resources>
+    <!-- General -->
+    <string name="app_name">Group Vicotry SPA</string>
+    <string name="btn_salir">Salir</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="btn_guardar">Guardar</string>
+
+    <!-- Login (activity_login.xml) -->
+    <string name="login_titulo">Group Victory SPA</string>
+    <string name="login_subtitulo">Expertos en Seguridad</string>
+    <string name="hint_correo">Correo</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="btn_iniciar_sesion">Iniciar Sesión</string>
+
+    <!-- Panel Guardia (activity_main.xml y fragment_turno.xml) -->
+    <string name="titulo_toolbar_guardia">Control de Guardias</string>
+    <string name="placeholder_guardia">Guardia: Cargando...</string>
+    <string name="placeholder_instalacion">Instalación: Cargando...</string>
+    <string name="titulo_estado_gps">Estado de Ubicación GPS</string>
+    <string name="estado_gps_obteniendo">Obteniendo señal GPS...</string>
+    <string name="btn_fijar_puesto_demo">Fijar puesto aquí (Demo)</string>
+    <string name="btn_entrada">Entrada</string>
+    <string name="btn_salida">Salida</string>
+    <string name="btn_ronda_qr">Ronda QR</string>
+    <string name="btn_novedad">Novedad</string>
+    <string name="placeholder_contador_registros">Registros en este dispositivo: 0</string>
+
+    <!-- Fila Historial (item_marcaje.xml) -->
+    <string name="placeholder_tipo_marcaje">ENTRADA DE TURNO</string>
+    <string name="placeholder_fecha_hora">00/00/0000 00:00:00</string>
+    <string name="placeholder_coordenadas">GPS: 0.00000, 0.00000</string>
+    <string name="desc_estado_sync">Estado de sincronización</string>
+    <string name="estado_sync_pendiente">Pendiente</string>
+
+    <!-- Escaner QR (activity_escaner_qr.xml) -->
+    <string name="instruccion_escaner_qr">Apunta al código QR del punto de control</string>
+    <string name="btn_linterna">Linterna</string>
+
+    <!-- Novedades (fragment_novedad.xml) -->
+    <string name="titulo_reportar_novedad">Reportar Novedad en Turno</string>
+    <string name="hint_titulo_novedad">Título del incidente</string>
+    <string name="hint_descripcion_novedad">Descripción detallada</string>
+    <string name="titulo_nivel_urgencia">Nivel de Urgencia</string>
+    <string name="prioridad_baja">Baja</string>
+    <string name="prioridad_media">Media</string>
+    <string name="prioridad_critica">Crítica</string>
+    <string name="btn_adjuntar_foto">Tomar Fotografía de Evidencia</string>
+    <string name="desc_preview_foto">Vista previa de evidencia</string>
+
+    <!-- Panel Supervisor (activity_supervisor_main.xml) -->
+    <string name="titulo_toolbar_supervisor">Panel de Supervisión en Vivo</string>
+    <string name="placeholder_resumen_supervision">Últimos registros recibidos: 0</string>
+
+    <string name="estado_sync_nube">En nube</string>
+</resources>

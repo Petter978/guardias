@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "609847370420",
+    "project_id": "guardiasdb-88ab0",
+    "storage_bucket": "guardiasdb-88ab0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609847370420:android:b214ecacfc3d1af4152de1",
+        "android_client_info": {
+          "package_name": "com.stomas.guardias"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5WEhnb9dpkkHB3NfT2ngXUGLPumTgdlY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

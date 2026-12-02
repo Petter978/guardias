@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark_primary"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Cabecera con Avatar y Datos del Guardia -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="@string/placeholder_guardia"
+            android:src="@drawable/ic_guardia_avatar" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvSaludoGuardia"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/placeholder_guardia"
+                android:textColor="@color/text_primary_light"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvNombreInstalacion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:drawablePadding="4dp"
+                android:text="@string/placeholder_instalacion"
+                android:textColor="@color/text_secondary_muted"
+                android:textSize="13sp"
+                app:drawableEndCompat="@android:drawable/ic_dialog_map"
+                app:drawableTint="@color/text_secondary_muted" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Tarjeta de Estado GPS -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardEstadoGps"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:cardBackgroundColor="@color/bg_card_dark"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="4dp"
+        app:strokeColor="@color/stroke_card_dark"
+        app:strokeWidth="1.5dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/titulo_estado_gps"
+                android:textColor="@color/text_primary_light"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvEstadoGeocerca"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/estado_gps_obteniendo"
+                android:textColor="@color/status_amber_warning"
+                android:textSize="13sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnFijarPuestoDemo"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_gravity="end"
+                android:minWidth="48dp"
+                android:text="@string/btn_fijar_puesto_demo"
+                android:textColor="@color/accent_cyan"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Fila 1: Botones Pildora de Entrada y Salida -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMarcarEntrada"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:enabled="false"
+            android:text="@string/btn_entrada"
+            android:textAllCaps="false"
+            android:textColor="@color/selector_btn_turno"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/selector_btn_entrada"
+            app:cornerRadius="26dp"
+            app:icon="@android:drawable/ic_input_add"
+            app:iconGravity="textStart"
+            app:iconTint="@color/selector_btn_turno" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMarcarSalida"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:enabled="false"
+            android:text="@string/btn_salida"
+            android:textAllCaps="false"
+            android:textColor="@color/selector_btn_salida"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/selector_btn_salida"
+            app:cornerRadius="26dp"
+            app:icon="@android:drawable/ic_menu_revert"
+            app:iconGravity="textStart"
+            app:iconTint="@color/selector_btn_salida" />
+    </LinearLayout>
+
+    <!-- Fila 2: Botones Pildora Contorneados de Ronda QR y Novedad -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEscanearQr"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:text="@string/btn_ronda_qr"
+            android:textAllCaps="false"
+            android:textColor="@color/accent_blue_soft"
+            android:textSize="14sp"
+            app:backgroundTint="@color/bg_card_dark"
+            app:cornerRadius="25dp"
+            app:icon="@android:drawable/ic_menu_camera"
+            app:iconGravity="textStart"
+            app:iconTint="@color/accent_blue_soft"
+            app:strokeColor="@color/stroke_card_dark"
+            app:strokeWidth="1.5dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReportarNovedad"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:text="@string/btn_novedad"
+            android:textAllCaps="false"
+            android:textColor="@color/accent_blue_soft"
+            android:textSize="14sp"
+            app:backgroundTint="@color/bg_card_dark"
+            app:cornerRadius="25dp"
+            app:icon="@android:drawable/ic_dialog_alert"
+            app:iconGravity="textStart"
+            app:iconTint="@color/accent_blue_soft"
+            app:strokeColor="@color/stroke_card_dark"
+            app:strokeWidth="1.5dp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvContadorRegistros"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/placeholder_contador_registros"
+        android:textColor="@color/text_primary_light"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvHistorialMarcajes"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1" />
+
+</LinearLayout>
